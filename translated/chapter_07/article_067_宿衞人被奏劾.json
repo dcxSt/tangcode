@@ -1,0 +1,29 @@
+{
+  "article_id": "c7_a10",
+  "article_number": 67,
+  "global_article_number": 72,
+  "title_chinese": "宿衞人被奏劾",
+  "title_pinyin": "",
+  "title_english": "宿衞人被奏劾",
+  "law_text": {
+    "chinese": "諸宿衞人被奏劾者，本司先收其仗，違者徒一年。謂在宮殿中直者。",
+    "english": "All palace guards who are impeached or accused (宿衫人被奏劾者) shall have their weapons confiscated by the relevant authority first; those who violate this order shall be sentenced to one year of penal servitude. This refers specifically to those on duty within the palace (謂在宮殿中直者)."
+  },
+  "commentary": {
+    "chinese": "「宿衞人」，謂衞士已上、諸衞大將軍以下。有犯法被奏劾者，「本司」，謂當衞主司及主帥等，先收其杖。違而不收者，得徒一年。本司及主帥，各以所管應收仗而不收者一人得罪。謂在宮殿中當上直者，宮外宿不在此限。",
+    "english": "\" Palace Guards,\" referring to military personnel from lower-ranking soldiers up to Grand Generals. If any of these individuals commit a crime and are accused, \"the relevant authority\" refers to the officials overseeing the palace guards, including their main supervisors. These authorities must immediately seize the accused individual's weapons. If they fail to do so, they will be sentenced to one year of hard labor. Each supervisor and commander is held responsible for failing to confiscate the weapons of those under their command. This regulation applies specifically to those on duty inside or near the palace; guards stationed outside the palace are exempt from this rule."
+  },
+  "annotations": [
+    {
+      "chinese": "謂在宮殿中直者。",
+      "english": "Those who are on duty (直者) within the palace."
+    }
+  ],
+  "qa_pairs": [],
+  "footnotes": null,
+  "translation_status": "partial",
+  "translation_errors": [
+    "Title: Failed to get pinyin/translation: Unknown error"
+  ],
+  "saved_at": "2026-01-06T10:50:31.031980"
+}

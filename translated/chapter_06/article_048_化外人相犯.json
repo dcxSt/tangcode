@@ -1,0 +1,24 @@
+{
+  "article_id": "c6_a4",
+  "article_number": 48,
+  "global_article_number": 53,
+  "title_chinese": "化外人相犯",
+  "title_pinyin": "",
+  "title_english": "化外人相犯",
+  "law_text": {
+    "chinese": "諸化外人，同類自相犯者，各依本俗法；異類相犯者，以法律論。",
+    "english": "All foreigners (化外人 huà wài rén) who commit offenses against others of the same kind shall be dealt with according to their own customary laws (本俗法 běn sú fǎ); those who commit offenses against others of a different kind shall be tried under Tang law."
+  },
+  "commentary": {
+    "chinese": "「化外人」，謂蕃夷之國，別立君長者，各有風俗，制法不同。其有同類自相犯者，須問本國之制，依其俗法斷之。異類相犯者，若高麗之與百濟相犯之類，皆以國家法律，論定刑名。",
+    "english": "Regarding \"those beyond the reach of Chinese culture,\" this refers to foreign lands with their own leaders, each having distinct customs and laws. When individuals from the same group commit offenses against one another, we inquire into their national regulations and adjudicate according to their customary law.\n\nFor cases where different groups offend one another—such as between Goguryeo and Baekje—we apply the state's legal code to determine the criminal charges and penalties."
+  },
+  "annotations": [],
+  "qa_pairs": [],
+  "footnotes": null,
+  "translation_status": "partial",
+  "translation_errors": [
+    "Title: Failed to get pinyin/translation: Unknown error"
+  ],
+  "saved_at": "2026-01-06T08:07:10.068498"
+}

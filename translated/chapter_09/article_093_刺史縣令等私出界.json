@@ -1,0 +1,29 @@
+{
+  "article_id": "c9_a3",
+  "article_number": 93,
+  "global_article_number": 99,
+  "title_chinese": "刺史縣令等私出界",
+  "title_pinyin": "",
+  "title_english": "刺史縣令等私出界",
+  "law_text": {
+    "chinese": "諸刺史、縣令、折衝、果毅，私自出界者，杖一百。經宿乃坐。",
+    "english": "All magistrates (刺史), county chiefs (縣令), military officers (折衝), and果毅 (guǒyì) who leave their jurisdictions without authorization shall be punished with one hundred blows. If they stay overnight outside their jurisdiction, this penalty applies."
+  },
+  "commentary": {
+    "chinese": "州、縣有境界，折衝府有地團。不因公事，私自出境界者，杖一百。注云「經宿乃坐」，既不云「經日」，即非百刻之限。但是經宿，即合此坐。",
+    "english": "States (州) and counties (縣) have defined territorial boundaries, and military commands (折衝府) have their own jurisdictions. If an official leaves their assigned boundary without proper authorization for public affairs, they shall be punished with one hundred lashes. The note specifies that this punishment applies only if the official \"stays overnight\" outside the boundary, as it does not mention a full day's duration (百刻). Therefore, any stay overnight beyond the boundary falls under this penalty."
+  },
+  "annotations": [
+    {
+      "chinese": "經宿乃坐。",
+      "english": "\"If one remains overnight, they shall be held liable.\""
+    }
+  ],
+  "qa_pairs": [],
+  "footnotes": null,
+  "translation_status": "partial",
+  "translation_errors": [
+    "Title: Failed to get pinyin/translation: Unknown error"
+  ],
+  "saved_at": "2026-01-06T13:28:35.351625"
+}

@@ -1,0 +1,24 @@
+{
+  "article_id": "c11_a13",
+  "article_number": 145,
+  "global_article_number": 152,
+  "title_chinese": "率斂所監臨財物",
+  "title_pinyin": "",
+  "title_english": "率斂所監臨財物",
+  "law_text": {
+    "chinese": "諸率斂所監臨財物饋遺人者，雖不入己，以受所監臨財物論。",
+    "english": "Any official who collects or manages property under their supervision and gives it as a gift to others, even if they do not keep it for themselves, shall be treated as having accepted such supervised property (受所監臨財物)."
+  },
+  "commentary": {
+    "chinese": "率斂者，謂率人斂物，或以身率人以取財物饋遺人者，雖不入己，併倍以受所監臨財物論。若自入者，同「乞取」法。既是率斂之物，與者不合有罪，其物還主。",
+    "english": "A person who leads or organizes the collection of goods (率斂者) refers to someone who either personally organizes the gathering of items or uses their position to lead others in collecting property, which is then used as gifts. Even if such a person does not keep the items for themselves, they are still guilty under the law for misappropriating property under their supervision, and the punishment will be doubled. If the person keeps the items for themselves, it shall be treated the same as embezzlement (乞取). Since these are items obtained through such means, those who give them are not held liable, and the items should be returned to their rightful owner."
+  },
+  "annotations": [],
+  "qa_pairs": [],
+  "footnotes": null,
+  "translation_status": "partial",
+  "translation_errors": [
+    "Title: Failed to get pinyin/translation: Unknown error"
+  ],
+  "saved_at": "2026-01-06T18:29:43.603614"
+}

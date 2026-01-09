@@ -1,0 +1,45 @@
+{
+  "article_id": "c1_a3",
+  "article_number": 3,
+  "global_article_number": 5,
+  "title_chinese": "徒刑",
+  "title_pinyin": "",
+  "title_english": "徒刑",
+  "law_text": {
+    "chinese": "",
+    "english": ""
+  },
+  "commentary": {
+    "chinese": "徒者，奴也，蓋奴辱之。《周禮》云「其奴男子入于罪隸」，又「任之以事，寘以圜土而收教之。上罪三年而捨，中罪二年而捨，下罪一年而捨」，此並徒刑也。蓋始於周。",
+    "english": "Du xing (徒刑), refers to forced labor, akin to slavery (nú yě 奴也), intended to bring dishonor. As stated in *The Zhou Rituals* (*周禮*): \"Male slaves were assigned to penal servitude (zui li 罪隸),\" and further, \"they were assigned tasks and confined to a circular prison (yuan tu 圜土) for re-education. Those guilty of serious offenses served three years before release, those with moderate offenses two years, and minor offenders one year.\" These are all forms of du xing (徒刑). This system of punishment originated during the Zhou Dynasty."
+  },
+  "annotations": [
+    {
+      "chinese": "贖銅二十斤。",
+      "english": "Redemption with twenty jīn of copper."
+    },
+    {
+      "chinese": "贖銅三十斤。",
+      "english": "Redemption by paying thirty jīn of copper (贖)."
+    },
+    {
+      "chinese": "贖銅四十斤。",
+      "english": "Redeem with forty jīn of copper (贖銅)."
+    },
+    {
+      "chinese": "贖銅五十斤。",
+      "english": "Redemption of fifty jīn of copper."
+    },
+    {
+      "chinese": "贖銅六十斤。",
+      "english": "Redemption: Pay sixty jīn of copper."
+    }
+  ],
+  "qa_pairs": [],
+  "footnotes": null,
+  "translation_status": "partial",
+  "translation_errors": [
+    "Title: Failed to get pinyin/translation: Unknown error"
+  ],
+  "saved_at": "2026-01-05T21:41:37.224182"
+}

@@ -1,0 +1,2068 @@
+{
+  "started_at": "2026-01-05T20:22:51.836063",
+  "last_updated": "2026-01-08T06:45:34.480458",
+  "completed_articles": [
+    "c0_a4",
+    "c1_a1",
+    "c1_a4",
+    "c1_a6",
+    "c1_a7",
+    "c1_a9",
+    "c2_a2",
+    "c2_a8",
+    "c2_a10",
+    "c2_a11",
+    "c2_a13",
+    "c3_a3",
+    "c3_a4",
+    "c3_a6",
+    "c3_a8",
+    "c3_a12",
+    "c4_a2",
+    "c6_a1",
+    "c6_a6",
+    "c6_a11",
+    "c6_a12",
+    "c7_a15",
+    "c7_a16",
+    "c8_a7",
+    "c8_a12",
+    "c8_a13",
+    "c8_a14",
+    "c8_a17",
+    "c9_a4",
+    "c9_a5",
+    "c9_a17",
+    "c9_a20",
+    "c10_a15",
+    "c10_a19",
+    "c10_a21",
+    "c11_a3",
+    "c11_a12",
+    "c11_a16",
+    "c11_a19",
+    "c12_a1",
+    "c12_a5",
+    "c12_a8",
+    "c12_a10",
+    "c12_a11",
+    "c13_a1",
+    "c13_a5",
+    "c13_a11",
+    "c13_a15",
+    "c13_a20",
+    "c14_a9",
+    "c14_a10",
+    "c14_a16",
+    "c15_a1",
+    "c15_a4",
+    "c15_a11",
+    "c15_a13",
+    "c15_a17",
+    "c15_a18",
+    "c15_a21",
+    "c15_a29",
+    "c16_a4",
+    "c16_a6",
+    "c16_a13",
+    "c16_a16",
+    "c16_a19",
+    "c16_a20",
+    "c17_a1",
+    "c17_a5",
+    "c17_a9",
+    "c17_a11",
+    "c17_a13",
+    "c18_a3",
+    "c18_a7",
+    "c18_a9",
+    "c19_a3",
+    "c19_a4",
+    "c19_a6",
+    "c19_a12",
+    "c19_a13",
+    "c19_a15",
+    "c19_a16",
+    "c20_a2",
+    "c20_a14",
+    "c21_a1",
+    "c21_a5",
+    "c21_a8",
+    "c21_a10",
+    "c22_a2",
+    "c22_a12",
+    "c22_a13",
+    "c23_a4",
+    "c23_a6",
+    "c24_a10",
+    "c24_a11",
+    "c24_a14",
+    "c25_a1",
+    "c25_a2",
+    "c25_a3",
+    "c25_a11",
+    "c25_a12",
+    "c25_a14",
+    "c25_a15",
+    "c25_a16",
+    "c25_a17",
+    "c25_a18",
+    "c25_a22",
+    "c25_a23",
+    "c25_a24",
+    "c25_a26",
+    "c25_a27",
+    "c26_a1",
+    "c26_a3",
+    "c26_a6",
+    "c26_a7",
+    "c26_a12",
+    "c26_a14",
+    "c26_a16",
+    "c26_a31",
+    "c27_a1",
+    "c27_a2",
+    "c27_a4",
+    "c27_a7",
+    "c27_a10",
+    "c27_a14",
+    "c27_a15",
+    "c27_a21",
+    "c27_a25",
+    "c27_a27",
+    "c28_a15",
+    "c29_a1",
+    "c29_a8",
+    "c30_a5",
+    "c30_a8",
+    "c30_a9",
+    "c30_a20"
+  ],
+  "failed_articles": [
+    {
+      "article_id": "c0_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-05T21:13:21.851382"
+    },
+    {
+      "article_id": "c1_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-05T21:34:16.633424"
+    },
+    {
+      "article_id": "c1_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-05T21:41:37.224962"
+    },
+    {
+      "article_id": "c1_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-05T21:54:01.558788"
+    },
+    {
+      "article_id": "c2_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-05T23:01:23.312585"
+    },
+    {
+      "article_id": "c2_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-05T23:17:15.122919"
+    },
+    {
+      "article_id": "c2_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-05T23:44:09.926519"
+    },
+    {
+      "article_id": "c2_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-05T23:49:24.781985"
+    },
+    {
+      "article_id": "c2_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-05T23:53:15.839034"
+    },
+    {
+      "article_id": "c2_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-05T23:58:05.877603"
+    },
+    {
+      "article_id": "c2_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T00:21:35.647977"
+    },
+    {
+      "article_id": "c3_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T01:32:51.834432"
+    },
+    {
+      "article_id": "c3_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T01:47:15.785897"
+    },
+    {
+      "article_id": "c3_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T02:38:25.534841"
+    },
+    {
+      "article_id": "c3_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T03:07:53.258529"
+    },
+    {
+      "article_id": "c3_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T03:33:22.319113"
+    },
+    {
+      "article_id": "c3_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T03:42:51.173399"
+    },
+    {
+      "article_id": "c4_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T04:00:52.010285"
+    },
+    {
+      "article_id": "c4_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T04:34:15.853149"
+    },
+    {
+      "article_id": "c4_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T04:49:11.649638"
+    },
+    {
+      "article_id": "c4_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T05:05:54.147702"
+    },
+    {
+      "article_id": "c4_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T05:13:34.073230"
+    },
+    {
+      "article_id": "c4_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T05:25:48.901993"
+    },
+    {
+      "article_id": "c4_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T05:36:02.353445"
+    },
+    {
+      "article_id": "c5_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T05:55:51.867212"
+    },
+    {
+      "article_id": "c5_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T06:13:21.983488"
+    },
+    {
+      "article_id": "c5_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T06:23:58.144440"
+    },
+    {
+      "article_id": "c5_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T06:41:58.605130"
+    },
+    {
+      "article_id": "c5_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T06:50:23.597201"
+    },
+    {
+      "article_id": "c5_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T06:59:54.164726"
+    },
+    {
+      "article_id": "c5_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T07:06:54.359298"
+    },
+    {
+      "article_id": "c5_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T07:23:05.639138"
+    },
+    {
+      "article_id": "c6_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T07:55:15.117496"
+    },
+    {
+      "article_id": "c6_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T08:02:59.473442"
+    },
+    {
+      "article_id": "c6_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T08:07:10.069203"
+    },
+    {
+      "article_id": "c6_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T08:13:47.487074"
+    },
+    {
+      "article_id": "c6_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T08:27:48.562445"
+    },
+    {
+      "article_id": "c6_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T08:40:15.045026"
+    },
+    {
+      "article_id": "c6_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T08:46:26.319678"
+    },
+    {
+      "article_id": "c6_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T08:59:51.538850"
+    },
+    {
+      "article_id": "c6_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T09:33:44.943611"
+    },
+    {
+      "article_id": "c7_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T09:43:39.750395"
+    },
+    {
+      "article_id": "c7_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T09:54:03.830580"
+    },
+    {
+      "article_id": "c7_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T09:58:43.283713"
+    },
+    {
+      "article_id": "c7_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T10:03:49.821929"
+    },
+    {
+      "article_id": "c7_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T10:12:04.901058"
+    },
+    {
+      "article_id": "c7_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T10:21:36.213820"
+    },
+    {
+      "article_id": "c7_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T10:26:19.515507"
+    },
+    {
+      "article_id": "c7_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T10:40:44.704487"
+    },
+    {
+      "article_id": "c7_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T10:46:27.514358"
+    },
+    {
+      "article_id": "c7_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T10:50:31.032535"
+    },
+    {
+      "article_id": "c7_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T10:53:54.737288"
+    },
+    {
+      "article_id": "c7_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T10:58:38.180797"
+    },
+    {
+      "article_id": "c7_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T11:02:10.886414"
+    },
+    {
+      "article_id": "c7_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T11:09:24.355812"
+    },
+    {
+      "article_id": "c7_a17",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T11:31:09.776463"
+    },
+    {
+      "article_id": "c7_a18",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T11:35:42.836820"
+    },
+    {
+      "article_id": "c8_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T11:41:07.476478"
+    },
+    {
+      "article_id": "c8_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T11:45:11.485068"
+    },
+    {
+      "article_id": "c8_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T11:49:27.511160"
+    },
+    {
+      "article_id": "c8_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T11:54:29.413190"
+    },
+    {
+      "article_id": "c8_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T12:01:32.406514"
+    },
+    {
+      "article_id": "c8_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T12:16:10.479581"
+    },
+    {
+      "article_id": "c8_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T12:29:59.784873"
+    },
+    {
+      "article_id": "c8_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T12:33:26.749149"
+    },
+    {
+      "article_id": "c8_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T12:39:04.802481"
+    },
+    {
+      "article_id": "c8_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T12:43:15.594530"
+    },
+    {
+      "article_id": "c8_a15",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T13:02:48.065236"
+    },
+    {
+      "article_id": "c9_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T13:13:08.373466"
+    },
+    {
+      "article_id": "c9_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T13:22:52.106806"
+    },
+    {
+      "article_id": "c9_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T13:28:35.352275"
+    },
+    {
+      "article_id": "c9_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T13:45:33.079207"
+    },
+    {
+      "article_id": "c9_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T13:49:14.665927"
+    },
+    {
+      "article_id": "c9_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T13:58:59.318102"
+    },
+    {
+      "article_id": "c9_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T14:02:28.559215"
+    },
+    {
+      "article_id": "c9_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T14:07:20.767463"
+    },
+    {
+      "article_id": "c9_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T14:11:11.333065"
+    },
+    {
+      "article_id": "c9_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T14:21:47.906900"
+    },
+    {
+      "article_id": "c9_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T14:26:32.882322"
+    },
+    {
+      "article_id": "c9_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T14:31:28.312819"
+    },
+    {
+      "article_id": "c9_a15",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T14:35:58.893424"
+    },
+    {
+      "article_id": "c9_a16",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T14:42:00.198860"
+    },
+    {
+      "article_id": "c9_a18",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T14:50:10.560976"
+    },
+    {
+      "article_id": "c9_a19",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T14:56:00.617110"
+    },
+    {
+      "article_id": "c9_a21",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T15:06:10.352683"
+    },
+    {
+      "article_id": "c9_a22",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T15:12:57.681628"
+    },
+    {
+      "article_id": "c9_a23",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T15:16:37.017309"
+    },
+    {
+      "article_id": "c10_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T15:22:28.295783"
+    },
+    {
+      "article_id": "c10_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T15:28:10.519660"
+    },
+    {
+      "article_id": "c10_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T15:38:42.674481"
+    },
+    {
+      "article_id": "c10_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T15:44:45.488227"
+    },
+    {
+      "article_id": "c10_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T15:48:51.889801"
+    },
+    {
+      "article_id": "c10_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T15:52:49.473089"
+    },
+    {
+      "article_id": "c10_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T15:59:59.900631"
+    },
+    {
+      "article_id": "c10_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T16:06:02.531209"
+    },
+    {
+      "article_id": "c10_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T16:12:04.286164"
+    },
+    {
+      "article_id": "c10_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T16:17:52.994100"
+    },
+    {
+      "article_id": "c10_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T16:23:02.149986"
+    },
+    {
+      "article_id": "c10_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T16:27:34.154385"
+    },
+    {
+      "article_id": "c10_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T16:32:46.219469"
+    },
+    {
+      "article_id": "c10_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T16:39:47.773302"
+    },
+    {
+      "article_id": "c10_a16",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T16:53:36.838601"
+    },
+    {
+      "article_id": "c10_a17",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T16:58:22.447578"
+    },
+    {
+      "article_id": "c10_a18",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T17:03:04.973920"
+    },
+    {
+      "article_id": "c11_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T17:19:26.847287"
+    },
+    {
+      "article_id": "c11_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T17:25:54.931822"
+    },
+    {
+      "article_id": "c11_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T17:40:13.602744"
+    },
+    {
+      "article_id": "c11_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T17:44:24.373053"
+    },
+    {
+      "article_id": "c11_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T17:48:56.863162"
+    },
+    {
+      "article_id": "c11_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T17:52:37.557156"
+    },
+    {
+      "article_id": "c11_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T17:56:33.574870"
+    },
+    {
+      "article_id": "c11_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T18:00:45.552392"
+    },
+    {
+      "article_id": "c11_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T18:10:53.522069"
+    },
+    {
+      "article_id": "c11_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T18:21:35.348251"
+    },
+    {
+      "article_id": "c11_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T18:29:43.604349"
+    },
+    {
+      "article_id": "c11_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T18:38:18.783488"
+    },
+    {
+      "article_id": "c11_a15",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T18:43:04.628458"
+    },
+    {
+      "article_id": "c11_a17",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T18:50:42.659826"
+    },
+    {
+      "article_id": "c12_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T19:10:01.691388"
+    },
+    {
+      "article_id": "c12_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T19:18:47.463440"
+    },
+    {
+      "article_id": "c12_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T19:22:36.821180"
+    },
+    {
+      "article_id": "c12_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T19:32:30.918994"
+    },
+    {
+      "article_id": "c12_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T19:37:26.491197"
+    },
+    {
+      "article_id": "c12_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T19:48:36.414923"
+    },
+    {
+      "article_id": "c12_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T20:05:01.422755"
+    },
+    {
+      "article_id": "c12_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T20:09:12.682033"
+    },
+    {
+      "article_id": "c12_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T20:12:52.489973"
+    },
+    {
+      "article_id": "c12_a16",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T20:16:14.412896"
+    },
+    {
+      "article_id": "c13_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T20:26:49.428912"
+    },
+    {
+      "article_id": "c13_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T20:30:51.912918"
+    },
+    {
+      "article_id": "c13_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T20:35:39.928864"
+    },
+    {
+      "article_id": "c13_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T20:48:22.569124"
+    },
+    {
+      "article_id": "c13_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T20:53:44.902069"
+    },
+    {
+      "article_id": "c13_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T21:06:26.034203"
+    },
+    {
+      "article_id": "c13_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T21:10:15.549895"
+    },
+    {
+      "article_id": "c13_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T21:15:25.860401"
+    },
+    {
+      "article_id": "c13_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T21:35:04.413368"
+    },
+    {
+      "article_id": "c13_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T21:38:36.030450"
+    },
+    {
+      "article_id": "c13_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T21:45:29.163788"
+    },
+    {
+      "article_id": "c13_a16",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T22:01:59.551168"
+    },
+    {
+      "article_id": "c13_a17",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T22:07:37.982989"
+    },
+    {
+      "article_id": "c13_a18",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T22:11:42.969366"
+    },
+    {
+      "article_id": "c14_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T22:30:55.927354"
+    },
+    {
+      "article_id": "c14_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T22:36:19.052053"
+    },
+    {
+      "article_id": "c14_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T22:40:03.347983"
+    },
+    {
+      "article_id": "c14_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T22:44:22.906150"
+    },
+    {
+      "article_id": "c14_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T22:51:47.651683"
+    },
+    {
+      "article_id": "c14_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T22:56:18.300170"
+    },
+    {
+      "article_id": "c14_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T23:00:13.329890"
+    },
+    {
+      "article_id": "c14_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T23:08:21.425895"
+    },
+    {
+      "article_id": "c14_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T23:28:16.700066"
+    },
+    {
+      "article_id": "c14_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T23:32:41.766298"
+    },
+    {
+      "article_id": "c14_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T23:37:25.987576"
+    },
+    {
+      "article_id": "c14_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-06T23:48:04.870618"
+    },
+    {
+      "article_id": "c15_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T00:05:12.141480"
+    },
+    {
+      "article_id": "c15_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T00:09:19.319104"
+    },
+    {
+      "article_id": "c15_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T00:20:26.322664"
+    },
+    {
+      "article_id": "c15_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T00:26:42.548320"
+    },
+    {
+      "article_id": "c15_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T00:31:24.670328"
+    },
+    {
+      "article_id": "c15_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T00:37:25.989024"
+    },
+    {
+      "article_id": "c15_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T00:44:42.893402"
+    },
+    {
+      "article_id": "c15_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T00:51:02.035939"
+    },
+    {
+      "article_id": "c15_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T01:01:39.640455"
+    },
+    {
+      "article_id": "c15_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T01:12:11.648508"
+    },
+    {
+      "article_id": "c15_a15",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T01:19:05.629479"
+    },
+    {
+      "article_id": "c15_a16",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T01:23:28.333630"
+    },
+    {
+      "article_id": "c15_a19",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T01:39:30.144093"
+    },
+    {
+      "article_id": "c15_a20",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T01:43:07.103593"
+    },
+    {
+      "article_id": "c15_a22",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T01:53:18.311338"
+    },
+    {
+      "article_id": "c15_a23",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T01:57:09.189849"
+    },
+    {
+      "article_id": "c15_a24",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T02:00:43.234118"
+    },
+    {
+      "article_id": "c15_a25",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T02:05:14.508530"
+    },
+    {
+      "article_id": "c15_a27",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T02:09:27.941064"
+    },
+    {
+      "article_id": "c15_a28",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T02:15:59.040359"
+    },
+    {
+      "article_id": "c16_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T02:29:38.707882"
+    },
+    {
+      "article_id": "c16_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T02:35:23.332147"
+    },
+    {
+      "article_id": "c16_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T02:42:11.733829"
+    },
+    {
+      "article_id": "c16_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T03:04:31.586802"
+    },
+    {
+      "article_id": "c16_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T03:15:56.588503"
+    },
+    {
+      "article_id": "c16_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T03:22:44.458432"
+    },
+    {
+      "article_id": "c16_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T03:27:07.607436"
+    },
+    {
+      "article_id": "c16_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T03:30:37.554629"
+    },
+    {
+      "article_id": "c16_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T03:35:20.497957"
+    },
+    {
+      "article_id": "c16_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T03:42:24.012975"
+    },
+    {
+      "article_id": "c16_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T03:52:45.712087"
+    },
+    {
+      "article_id": "c16_a15",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T03:57:37.350293"
+    },
+    {
+      "article_id": "c16_a17",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T04:07:13.735750"
+    },
+    {
+      "article_id": "c16_a18",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T04:11:37.860722"
+    },
+    {
+      "article_id": "c16_a21",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T04:35:03.237456"
+    },
+    {
+      "article_id": "c16_a22",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T04:39:49.187410"
+    },
+    {
+      "article_id": "c16_a23",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T04:45:07.494484"
+    },
+    {
+      "article_id": "c16_a24",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T04:50:19.135896"
+    },
+    {
+      "article_id": "c17_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T05:18:10.113965"
+    },
+    {
+      "article_id": "c17_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T05:21:58.276810"
+    },
+    {
+      "article_id": "c17_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T05:30:43.997306"
+    },
+    {
+      "article_id": "c17_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T05:44:24.979291"
+    },
+    {
+      "article_id": "c17_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T05:49:18.459422"
+    },
+    {
+      "article_id": "c17_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T05:54:55.230953"
+    },
+    {
+      "article_id": "c17_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T06:07:49.081896"
+    },
+    {
+      "article_id": "c17_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T06:22:23.537128"
+    },
+    {
+      "article_id": "c18_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T06:33:24.893685"
+    },
+    {
+      "article_id": "c18_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T06:46:39.353108"
+    },
+    {
+      "article_id": "c18_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T07:09:01.702423"
+    },
+    {
+      "article_id": "c18_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T07:18:55.666743"
+    },
+    {
+      "article_id": "c18_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T07:27:39.863257"
+    },
+    {
+      "article_id": "c18_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T07:42:47.446441"
+    },
+    {
+      "article_id": "c19_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T07:58:41.445460"
+    },
+    {
+      "article_id": "c19_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T08:04:56.778815"
+    },
+    {
+      "article_id": "c19_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T08:21:27.362927"
+    },
+    {
+      "article_id": "c19_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T08:32:15.303491"
+    },
+    {
+      "article_id": "c19_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T08:47:32.913203"
+    },
+    {
+      "article_id": "c19_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T08:51:55.945223"
+    },
+    {
+      "article_id": "c19_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T08:56:02.730396"
+    },
+    {
+      "article_id": "c19_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T09:00:31.501673"
+    },
+    {
+      "article_id": "c19_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T09:20:43.637661"
+    },
+    {
+      "article_id": "c19_a17",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T09:43:38.906836"
+    },
+    {
+      "article_id": "c20_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T09:49:26.928688"
+    },
+    {
+      "article_id": "c20_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T10:05:53.420149"
+    },
+    {
+      "article_id": "c20_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T10:13:13.904990"
+    },
+    {
+      "article_id": "c20_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T10:17:41.562125"
+    },
+    {
+      "article_id": "c20_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T10:32:24.380723"
+    },
+    {
+      "article_id": "c20_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T10:41:50.403141"
+    },
+    {
+      "article_id": "c20_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T10:49:51.645911"
+    },
+    {
+      "article_id": "c20_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T10:59:20.067395"
+    },
+    {
+      "article_id": "c20_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T11:04:26.391023"
+    },
+    {
+      "article_id": "c20_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T11:13:37.900604"
+    },
+    {
+      "article_id": "c20_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T11:19:09.675533"
+    },
+    {
+      "article_id": "c20_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T11:27:25.556122"
+    },
+    {
+      "article_id": "c20_a15",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T11:45:05.156150"
+    },
+    {
+      "article_id": "c21_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T12:04:12.332831"
+    },
+    {
+      "article_id": "c21_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T12:11:49.419302"
+    },
+    {
+      "article_id": "c21_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T12:21:12.152666"
+    },
+    {
+      "article_id": "c21_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T12:39:33.021567"
+    },
+    {
+      "article_id": "c21_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T12:46:33.922916"
+    },
+    {
+      "article_id": "c21_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T12:59:09.218471"
+    },
+    {
+      "article_id": "c21_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T13:15:29.715545"
+    },
+    {
+      "article_id": "c21_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T13:20:38.673548"
+    },
+    {
+      "article_id": "c21_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T13:24:47.933073"
+    },
+    {
+      "article_id": "c21_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T13:30:32.245890"
+    },
+    {
+      "article_id": "c21_a15",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T13:40:11.067150"
+    },
+    {
+      "article_id": "c22_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T13:45:43.593675"
+    },
+    {
+      "article_id": "c22_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T13:56:43.469289"
+    },
+    {
+      "article_id": "c22_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T14:05:34.781056"
+    },
+    {
+      "article_id": "c22_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T14:11:04.128253"
+    },
+    {
+      "article_id": "c22_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T14:19:24.953162"
+    },
+    {
+      "article_id": "c22_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T14:27:07.812292"
+    },
+    {
+      "article_id": "c22_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T14:31:51.503391"
+    },
+    {
+      "article_id": "c22_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T14:39:05.643550"
+    },
+    {
+      "article_id": "c22_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T14:46:20.575691"
+    },
+    {
+      "article_id": "c22_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T14:53:07.471539"
+    },
+    {
+      "article_id": "c22_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T15:09:56.089635"
+    },
+    {
+      "article_id": "c22_a15",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T15:17:43.663073"
+    },
+    {
+      "article_id": "c22_a16",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T15:25:00.212373"
+    },
+    {
+      "article_id": "c23_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T15:40:16.654279"
+    },
+    {
+      "article_id": "c23_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T15:48:53.631294"
+    },
+    {
+      "article_id": "c23_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T15:54:47.099269"
+    },
+    {
+      "article_id": "c23_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T16:07:06.421147"
+    },
+    {
+      "article_id": "c23_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T16:18:15.437215"
+    },
+    {
+      "article_id": "c23_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T16:23:13.397600"
+    },
+    {
+      "article_id": "c23_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T16:26:52.148420"
+    },
+    {
+      "article_id": "c23_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T16:35:32.541419"
+    },
+    {
+      "article_id": "c23_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T16:43:09.476787"
+    },
+    {
+      "article_id": "c23_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T16:50:00.964549"
+    },
+    {
+      "article_id": "c23_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T16:57:02.353114"
+    },
+    {
+      "article_id": "c24_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T17:08:42.991147"
+    },
+    {
+      "article_id": "c24_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T17:19:37.667082"
+    },
+    {
+      "article_id": "c24_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T17:25:08.039363"
+    },
+    {
+      "article_id": "c24_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T17:35:11.178748"
+    },
+    {
+      "article_id": "c24_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T17:40:17.289909"
+    },
+    {
+      "article_id": "c24_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T17:51:35.601494"
+    },
+    {
+      "article_id": "c24_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T17:59:34.414124"
+    },
+    {
+      "article_id": "c24_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T18:04:41.304740"
+    },
+    {
+      "article_id": "c24_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T18:15:42.522860"
+    },
+    {
+      "article_id": "c24_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T18:41:35.516665"
+    },
+    {
+      "article_id": "c24_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T18:47:22.398614"
+    },
+    {
+      "article_id": "c24_a15",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T18:59:18.459778"
+    },
+    {
+      "article_id": "c24_a16",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T19:05:11.505629"
+    },
+    {
+      "article_id": "c25_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T19:29:46.063803"
+    },
+    {
+      "article_id": "c25_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T19:39:12.737052"
+    },
+    {
+      "article_id": "c25_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T19:46:23.104903"
+    },
+    {
+      "article_id": "c25_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T19:56:08.761016"
+    },
+    {
+      "article_id": "c25_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T20:06:00.178811"
+    },
+    {
+      "article_id": "c25_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T20:15:22.749277"
+    },
+    {
+      "article_id": "c25_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T20:22:30.860657"
+    },
+    {
+      "article_id": "c25_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T20:45:01.399480"
+    },
+    {
+      "article_id": "c25_a19",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T21:22:08.939222"
+    },
+    {
+      "article_id": "c25_a20",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T21:27:40.279070"
+    },
+    {
+      "article_id": "c25_a21",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T21:30:45.452498"
+    },
+    {
+      "article_id": "c25_a25",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T21:50:24.580589"
+    },
+    {
+      "article_id": "c26_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T22:06:56.280538"
+    },
+    {
+      "article_id": "c26_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T22:17:14.988396"
+    },
+    {
+      "article_id": "c26_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T22:22:13.703635"
+    },
+    {
+      "article_id": "c26_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T22:34:29.130992"
+    },
+    {
+      "article_id": "c26_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T22:41:54.984172"
+    },
+    {
+      "article_id": "c26_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T22:46:33.018703"
+    },
+    {
+      "article_id": "c26_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T22:49:51.175172"
+    },
+    {
+      "article_id": "c26_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T22:57:54.693944"
+    },
+    {
+      "article_id": "c26_a15",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T23:09:42.909145"
+    },
+    {
+      "article_id": "c26_a17",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T23:16:12.220387"
+    },
+    {
+      "article_id": "c26_a18",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T23:21:33.744125"
+    },
+    {
+      "article_id": "c26_a19",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T23:28:35.944344"
+    },
+    {
+      "article_id": "c26_a20",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T23:34:20.259685"
+    },
+    {
+      "article_id": "c26_a21",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T23:39:06.992089"
+    },
+    {
+      "article_id": "c26_a22",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T23:45:01.956960"
+    },
+    {
+      "article_id": "c26_a23",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T23:50:17.946579"
+    },
+    {
+      "article_id": "c26_a24",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-07T23:54:50.963725"
+    },
+    {
+      "article_id": "c26_a25",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T00:02:45.731627"
+    },
+    {
+      "article_id": "c26_a26",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T00:07:36.078262"
+    },
+    {
+      "article_id": "c26_a27",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T00:12:52.592842"
+    },
+    {
+      "article_id": "c26_a28",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T00:17:20.709746"
+    },
+    {
+      "article_id": "c26_a29",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T00:21:13.636917"
+    },
+    {
+      "article_id": "c26_a30",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T00:26:46.720846"
+    },
+    {
+      "article_id": "c26_a32",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T00:35:53.285490"
+    },
+    {
+      "article_id": "c26_a33",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T00:42:10.600616"
+    },
+    {
+      "article_id": "c26_a34",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T00:46:25.604298"
+    },
+    {
+      "article_id": "c27_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T01:00:39.543064"
+    },
+    {
+      "article_id": "c27_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T01:09:18.467746"
+    },
+    {
+      "article_id": "c27_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T01:13:12.781415"
+    },
+    {
+      "article_id": "c27_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T01:20:40.114967"
+    },
+    {
+      "article_id": "c27_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T01:24:30.222473"
+    },
+    {
+      "article_id": "c27_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T01:30:52.065258"
+    },
+    {
+      "article_id": "c27_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T01:33:20.374530"
+    },
+    {
+      "article_id": "c27_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T01:36:57.731568"
+    },
+    {
+      "article_id": "c27_a16",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T01:47:32.046846"
+    },
+    {
+      "article_id": "c27_a17",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T01:50:36.463325"
+    },
+    {
+      "article_id": "c27_a18",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T01:55:00.365019"
+    },
+    {
+      "article_id": "c27_a19",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T01:58:38.114956"
+    },
+    {
+      "article_id": "c27_a20",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T02:01:37.776287"
+    },
+    {
+      "article_id": "c27_a22",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T02:09:21.109558"
+    },
+    {
+      "article_id": "c27_a23",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T02:14:18.416636"
+    },
+    {
+      "article_id": "c27_a24",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T02:18:44.525553"
+    },
+    {
+      "article_id": "c27_a26",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T02:27:17.896118"
+    },
+    {
+      "article_id": "c27_a28",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T02:35:02.334948"
+    },
+    {
+      "article_id": "c28_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T02:43:05.900395"
+    },
+    {
+      "article_id": "c28_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T02:47:38.048630"
+    },
+    {
+      "article_id": "c28_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T02:54:23.085710"
+    },
+    {
+      "article_id": "c28_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T02:58:32.593729"
+    },
+    {
+      "article_id": "c28_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T03:03:39.912059"
+    },
+    {
+      "article_id": "c28_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T03:07:13.314242"
+    },
+    {
+      "article_id": "c28_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T03:11:51.045237"
+    },
+    {
+      "article_id": "c28_a8",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T03:15:34.431013"
+    },
+    {
+      "article_id": "c28_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T03:21:51.546015"
+    },
+    {
+      "article_id": "c28_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T03:27:11.181171"
+    },
+    {
+      "article_id": "c28_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T03:33:37.657983"
+    },
+    {
+      "article_id": "c28_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T03:36:48.115597"
+    },
+    {
+      "article_id": "c28_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T03:41:26.935354"
+    },
+    {
+      "article_id": "c28_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T03:45:51.750842"
+    },
+    {
+      "article_id": "c28_a16",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T03:57:37.939479"
+    },
+    {
+      "article_id": "c28_a17",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T04:03:55.330944"
+    },
+    {
+      "article_id": "c28_a18",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T04:15:53.578630"
+    },
+    {
+      "article_id": "c29_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T04:23:39.894895"
+    },
+    {
+      "article_id": "c29_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T04:30:04.992588"
+    },
+    {
+      "article_id": "c29_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T04:33:48.980543"
+    },
+    {
+      "article_id": "c29_a5",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T04:37:27.067534"
+    },
+    {
+      "article_id": "c29_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T04:44:49.648473"
+    },
+    {
+      "article_id": "c29_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T04:47:33.723329"
+    },
+    {
+      "article_id": "c29_a9",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T04:56:46.561585"
+    },
+    {
+      "article_id": "c29_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T05:03:10.424304"
+    },
+    {
+      "article_id": "c29_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T05:07:02.254871"
+    },
+    {
+      "article_id": "c29_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T05:09:50.495112"
+    },
+    {
+      "article_id": "c29_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T05:14:59.101662"
+    },
+    {
+      "article_id": "c29_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T05:18:34.063788"
+    },
+    {
+      "article_id": "c30_a1",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T05:25:02.977395"
+    },
+    {
+      "article_id": "c30_a2",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T05:28:33.095588"
+    },
+    {
+      "article_id": "c30_a3",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T05:32:25.467668"
+    },
+    {
+      "article_id": "c30_a4",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T05:35:03.809662"
+    },
+    {
+      "article_id": "c30_a6",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T05:54:31.388107"
+    },
+    {
+      "article_id": "c30_a7",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T05:58:15.104232"
+    },
+    {
+      "article_id": "c30_a10",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T06:08:47.912944"
+    },
+    {
+      "article_id": "c30_a11",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T06:12:25.610488"
+    },
+    {
+      "article_id": "c30_a12",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T06:15:50.566085"
+    },
+    {
+      "article_id": "c30_a13",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T06:19:37.719875"
+    },
+    {
+      "article_id": "c30_a14",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T06:23:03.849088"
+    },
+    {
+      "article_id": "c30_a15",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T06:26:34.434956"
+    },
+    {
+      "article_id": "c30_a16",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T06:31:20.838508"
+    },
+    {
+      "article_id": "c30_a17",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T06:34:27.541220"
+    },
+    {
+      "article_id": "c30_a18",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T06:38:16.619689"
+    },
+    {
+      "article_id": "c30_a19",
+      "error": "Title: Failed to get pinyin/translation: Unknown error",
+      "timestamp": "2026-01-08T06:42:02.209670"
+    }
+  ],
+  "chapters_completed": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15",
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c20",
+    "c21",
+    "c22",
+    "c23",
+    "c24",
+    "c25",
+    "c26",
+    "c27",
+    "c28",
+    "c29",
+    "c30"
+  ],
+  "current_chapter": "c30",
+  "current_article": "c30_a20"
+}

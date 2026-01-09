@@ -1,0 +1,22 @@
+{
+  "article_id": "c30_a8",
+  "article_number": 490,
+  "global_article_number": 501,
+  "title_chinese": "獄結竟取服辯",
+  "title_pinyin": "yù jié jìng qǔ fú biàn",
+  "title_english": "The conclusion of a prison case through obtaining the defendant's confession and defense.",
+  "law_text": {
+    "chinese": "諸獄結竟，徒以上，各呼囚及其家屬，具告罪名，仍取囚服辯。若不服者，聽其自理，更為審詳。違者，笞五十；死罪，杖一百。",
+    "english": "Upon concluding a case (獄結竟), for sentences of徒刑 (tú xíng) or more severe, each prisoner and their family members shall be summoned, and the specific charges (罪名, zuì míng) shall be fully explained to them. The prisoner's confession or defense (服辯, fú biàn) shall then be obtained. If the prisoner does not accept the charges, they may present their own arguments for self-defense (自理, zì lǐ), and the case shall be re-examined in detail (更為審詳, gèng wéi shěn xiáng). Any violation of this procedure shall result in fifty lashes with a whip (笞五十, chī wǔ shí) for those sentenced to徒刑 or below; for cases involving the death penalty (死罪, sǐ zuì), the punishment shall be one hundred blows with a staff (杖一百, zhàng yī bǎi)."
+  },
+  "commentary": {
+    "chinese": "「獄結竟」，謂徒以上刑名，長官同斷案已判訖，徒、流及死罪，各呼囚及其家屬，具告所斷之罪名，仍取囚服辯。其家人、親屬，唯止告示罪名，不須問其服否。囚若不服，聽其自理，依不服之狀，更為審詳。若不告家屬罪名，或不取囚服辯及不為審詳，流、徒罪並笞五十，死罪杖一百。",
+    "english": "\"When a case is concluded (獄結竟), it refers to cases involving sentences of banishment or more severe punishments (徒以上刑名). After the head official has jointly reviewed and finalized the verdict (斷案已判訖), for sentences of banishment, exile, or capital punishment, the prisoner and their family must be informed in detail of the charges and the decision. The prisoner's confession or defense must then be obtained. For the prisoner’s family members and relatives, only the charges and verdict need to be communicated; there is no need to inquire about their acceptance of the judgment. If the prisoner does not accept the verdict, they are allowed to present their own defense, and the case must be re-examined in accordance with the details of their objection. If the family is not informed of the charges, or if the prisoner’s confession or defense is not obtained, or if a thorough review is not conducted, officials responsible for sentences of banishment or exile will receive fifty lashes (笞五十), and those responsible for capital cases will receive one hundred blows with a rod (杖一百).\""
+  },
+  "annotations": [],
+  "qa_pairs": [],
+  "footnotes": null,
+  "translation_status": "complete",
+  "translation_errors": [],
+  "saved_at": "2026-01-08T06:01:32.056706"
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tang Code Search | 唐律疏議</title>
+  <meta name="description" content="Search the Tang Dynasty legal code (653 CE) using semantic search. Find relevant articles about ancient Chinese law.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="title-chinese">唐律疏議</h1>
+      <h2 class="title-english">Tang Code</h2>
+      <p class="subtitle">Search the Tang Dynasty legal code with commentary (653 CE)</p>
+    </header>
+
+    <div class="search-section">
+      <div class="search-box">
+        <input 
+          type="text" 
+          id="query" 
+          placeholder="e.g., punishment for stealing fruit from a garden"
+          autocomplete="off"
+        >
+        <button id="search-btn" disabled>Search</button>
+      </div>
+      <div id="status" class="status">Loading...</div>
+    </div>
+
+    <main id="results" class="results"></main>
+
+    <footer>
+      <p>513 articles from the Tang Code (唐律疏議)</p>
+      <p class="footer-note">Semantic search powered by local AI</p>
+    </footer>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "article_id": "c30_a4",
+  "article_number": 486,
+  "global_article_number": 497,
+  "title_chinese": "制敕斷罪",
+  "title_pinyin": "",
+  "title_english": "制敕斷罪",
+  "law_text": {
+    "chinese": "諸制敕斷罪，臨時處分，不為永格者，不得引為後比。若輒引，致罪有出入者，以故失論。",
+    "english": "Imperial edicts (制敕) used to determine guilt and make临时dispositions shall not be cited as precedents for future cases if they are not permanent regulations. If anyone cites them without authorization, leading to discrepancies in the determination of guilt or punishment, they shall be charged with intentional or negligent errors (故失)."
+  },
+  "commentary": {
+    "chinese": "事有時宜，故人主權斷制敕，量情處分。不為永格者，不得引為後比。若有輒引，致罪有出入者，「以故失論」，謂故引有出入，各得下條故出入之罪；其失引者，亦準下條失出入罪論。",
+    "english": "There are circumstances that call for timely decisions, which is why the sovereign has the authority to issue imperial edicts (制敕) and make judgments based on the situation. Since these decrees are not intended to establish permanent rules (永格), they cannot be cited as precedents for future cases. If someone were to cite such a decree improperly, leading to discrepancies in sentencing, they would be \"punished for intentional or negligent error (故失論).\" Specifically, if the discrepancy was intentional, both parties involved would face penalties under the lesser charge of intentional error; if it was due to negligence, they would also be penalized according to the lesser charge of negligent error."
+  },
+  "annotations": [],
+  "qa_pairs": [],
+  "footnotes": null,
+  "translation_status": "partial",
+  "translation_errors": [
+    "Title: Failed to get pinyin/translation: Unknown error"
+  ],
+  "saved_at": "2026-01-08T05:35:03.808899"
+}

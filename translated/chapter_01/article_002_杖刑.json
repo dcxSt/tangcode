@@ -1,0 +1,45 @@
+{
+  "article_id": "c1_a2",
+  "article_number": 2,
+  "global_article_number": 4,
+  "title_chinese": "杖刑",
+  "title_pinyin": "",
+  "title_english": "杖刑",
+  "law_text": {
+    "chinese": "",
+    "english": ""
+  },
+  "commentary": {
+    "chinese": "《說文》云「杖者持也」，而可以擊人者歟？《家語》云：「舜之事父，小杖則受，大杖則走。」《國語》云：「薄刑用鞭扑。」《書》云：「鞭作官刑。」猶今之杖刑者也。又蚩尤作五虐之刑，亦用鞭扑。源其濫觴，所從來遠矣。漢景帝以笞者已死而笞未畢，改三百曰二百，二百曰一百。奕代沿流，曾微增損。爰洎隨室，以杖易鞭。今律云「累決笞、杖者，不得過二百」，蓋循漢制也。",
+    "english": "The *Shuowen Jiezi* explains, *\"Zhang refers to holding,\"* but does it also mean something used to strike others? The *Jia Yu* states: *\"When Shun served his father, he accepted punishment with a small staff, but fled when struck with a large one.\"* The *Guoyu* says: *\"Light punishments use whips and rods.\"* The *Shangshu* records: *\"Whips are used as official punishments,\"* which is similar to the modern form of caning. Additionally, Chiyou created five cruel forms of punishment, also employing whips and rods. Tracing its origins, this practice has a long history. Emperor Jing of Han reduced the number of lashes from three hundred to two hundred, and later from two hundred to one hundred, as some died before completing their sentence. Subsequent generations followed this system with little change. By the Sui Dynasty, canes replaced whips. The current law states: *\"When administering cumulative floggings or canings, they must not exceed two hundred strokes,\"* continuing the Han tradition."
+  },
+  "annotations": [
+    {
+      "chinese": "贖銅六斤。",
+      "english": "\"Redeem by paying six jīn of copper.\""
+    },
+    {
+      "chinese": "贖銅七斤。",
+      "english": "Redemption by paying seven jīn of copper."
+    },
+    {
+      "chinese": "贖銅八斤。",
+      "english": "Pay a fine of eight jīn of copper (贖)."
+    },
+    {
+      "chinese": "贖銅九斤。",
+      "english": "Pay nine jīn (nine斤) of copper as redemption."
+    },
+    {
+      "chinese": "贖銅十斤。",
+      "english": "Pay a redemption fine of copper (贖) weighing ten jīn."
+    }
+  ],
+  "qa_pairs": [],
+  "footnotes": null,
+  "translation_status": "partial",
+  "translation_errors": [
+    "Title: Failed to get pinyin/translation: Unknown error"
+  ],
+  "saved_at": "2026-01-05T21:34:16.632734"
+}

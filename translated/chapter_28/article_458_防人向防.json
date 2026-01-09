@@ -1,0 +1,29 @@
+{
+  "article_id": "c28_a8",
+  "article_number": 458,
+  "global_article_number": 469,
+  "title_chinese": "防人向防",
+  "title_pinyin": "",
+  "title_english": "防人向防",
+  "law_text": {
+    "chinese": "諸防人向防及在防未滿而亡者，鎮人亦同。一日杖八十，三日加一等。",
+    "english": "Any military personnel who go on duty or die before completing their duty, as well as townsmen stationed there, are subject to the same rules. For one day, eighty lashes with a stick; for every additional three days, increase the punishment by one degree."
+  },
+  "commentary": {
+    "chinese": "「防人向防」，謂上道訖逃走，及在防年限未滿而亡者，鎮人亦同，一日杖八十，三日加一等。既無罪止之文，加至流三千里。亡日未到罪止，鎮防日已滿者，計應還之日，同在家亡法，累併為罪。",
+    "english": "\"Deserting one’s post (防人向防)\" refers to those who flee after being assigned to guard duty or desert before completing their term, as well as those stationed at defense posts who abscond before their service period is complete. For each day of desertion, the punishment begins with eighty lashes (杖八十), and for every additional three days, the penalty increases by one level. Since there is no stipulation limiting the severity of the punishment, it escalates to banishment three thousand li away (流三千里). If the deserter has not yet reached the point where their sentence would cease but their term of service at the defense post has ended, they are treated as if they deserted from home. In such cases, the penalties are combined and applied cumulatively."
+  },
+  "annotations": [
+    {
+      "chinese": "鎮人亦同。",
+      "english": "Garrison personnel (鎮人) are also subject to these regulations."
+    }
+  ],
+  "qa_pairs": [],
+  "footnotes": null,
+  "translation_status": "partial",
+  "translation_errors": [
+    "Title: Failed to get pinyin/translation: Unknown error"
+  ],
+  "saved_at": "2026-01-08T03:15:34.430423"
+}

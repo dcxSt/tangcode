@@ -1,0 +1,12 @@
+{
+  "name": "tangcode-embeddings",
+  "version": "1.0.0",
+  "description": "Build script for Tang Code semantic search embeddings",
+  "type": "module",
+  "scripts": {
+    "build": "node build-embeddings.js"
+  },
+  "dependencies": {
+    "@xenova/transformers": "^2.17.0"
+  }
+}

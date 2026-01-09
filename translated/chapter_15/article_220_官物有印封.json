@@ -1,0 +1,24 @@
+{
+  "article_id": "c15_a25",
+  "article_number": 220,
+  "global_article_number": 231,
+  "title_chinese": "官物有印封",
+  "title_pinyin": "",
+  "title_english": "官物有印封",
+  "law_text": {
+    "chinese": "諸官物有印封，不請所由官司，而主典擅開者，杖六十。",
+    "english": "If any government property (官物), which is sealed with an official seal (印封), is opened without requesting permission from the relevant authorities (所由官司) by its custodians (主典) acting on their own authority (擅開), the offender shall be punished by sixty strokes of the cane (杖六十)."
+  },
+  "commentary": {
+    "chinese": "但是官物，有封閉印記，欲開者皆請所由官司。其主典不請官司而擅開者，杖六十。",
+    "english": "But for official property (官物), which are sealed and marked with an official seal, anyone wishing to open them must first seek approval from the appropriate government office. If the custodian does not request permission and擅自 opens them, they shall be punished with sixty blows."
+  },
+  "annotations": [],
+  "qa_pairs": [],
+  "footnotes": null,
+  "translation_status": "partial",
+  "translation_errors": [
+    "Title: Failed to get pinyin/translation: Unknown error"
+  ],
+  "saved_at": "2026-01-07T02:05:14.507785"
+}

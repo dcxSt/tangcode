@@ -1,0 +1,29 @@
+{
+  "article_id": "c7_a9",
+  "article_number": 66,
+  "global_article_number": 71,
+  "title_chinese": "登高臨宮中",
+  "title_pinyin": "",
+  "title_english": "登高臨宮中",
+  "law_text": {
+    "chinese": "諸登高臨宮中者，徒一年；殿中，加二等。\n【疏】議曰：宮殿之所，皆不得登高臨視。若視宮中，徒一年；視殿中，徒二年。\n若於宮殿中行御道者，徒一年；有橫道及門仗外越過者，非。\n【疏】議曰：宮殿中當正門爲「御道」，人臣並不得行。其在宮殿中及宮城中而行御道者，各徒一年。若有橫道，殿前即有橫階，殿內亦有橫道；殿門、宮門內外立仗之處，仗外雖無橫道：越過者無罪。\n宮門外者，笞五十。誤者，各減二等。",
+    "english": "**Law Text:**  \nAny person who ascends a high place to overlook the palace precincts (登高臨宮中) shall be sentenced to one year of penal servitude (徒一年). If they do so within the imperial hall area (殿中), their punishment is increased by two degrees.\n\n**Commentary:**  \nIt is decreed that all areas within the palace and hall are forbidden for such overlooking. If someone overlooks the palace precincts, they shall receive one year of penal servitude; if they do so within the imperial hall area, they shall receive three years of penal servitude.\n\nIf a person walks on the imperial path (行御道) within the palace or hall, they shall be sentenced to one year of penal servitude. If there are cross-paths (橫道) or if someone crosses outside the ceremonial guard area (門仗外越過), no penalty applies.\n\n**Commentary:**  \nThe main thoroughfare in front of the palace gates is designated as the \"imperial path\" (御道). All subjects are prohibited from walking on it. If a person walks on the imperial path within the palace or hall, they shall each receive one year of penal servitude. Cross-paths exist both before the hall and within its interior; likewise, cross-paths may be found at the gates of the palace and hall. The ceremonial guard area is established inside and outside these gates. If someone crosses outside this area where no cross-path exists, they are not subject to punishment.\n\n**Law Text:**  \nIf a person commits such an offense outside the palace gates (宮門外者), they shall receive fifty lashes (笞五十). If the offense was accidental (誤者), their punishment is reduced by two degrees."
+  },
+  "commentary": {
+    "chinese": "宮殿之所，皆不得登高臨視。若視宮中，徒一年；視殿中，徒二年。\n若於宮殿中行御道者，徒一年；有橫道及門仗外越過者，非。\n\n宮殿中當正門爲「御道」，人臣並不得行。其在宮殿中及宮城中而行御道者，各徒一年。若有橫道，殿前即有橫階，殿內亦有橫道；殿門、宮門內外立仗之處，仗外雖無橫道：越過者無罪。\n宮門外者，笞五十。誤者，各減二等。\n\n嘉德等門爲宮門，順天等門爲宮城門。準例，宮城門有犯，與宮門同。今云「宮門外」者，即順天門外行御道者，得笞五十。「誤者，各減二等」，謂從殿中至宮門外，誤行御道者，各得減二等。其登高臨宮、殿中有誤者，亦減罪二等。",
+    "english": "Within the palace precincts, no one shall climb high places to overlook them. If one looks into the palace grounds, they shall be sentenced to one year of penal servitude; if one looks into the main hall, they shall receive two years.\n\nIf someone walks on the imperial path within the palace, they shall be sentenced to one year of penal servitude. Those who cross unauthorized paths or pass beyond the ceremonial guard posts are exempt from punishment.\n\nThe central avenue before the main gate of the palace is designated as the \"imperial path\" (御道), and no officials may walk upon it. If anyone within the palace grounds or the inner city walks on the imperial path, they shall each be sentenced to one year of penal servitude. Unauthorized paths include those leading across the front of the hall and inside its chambers; at the gates of the palace and the inner city, where guards are stationed, even if there is no designated unauthorized path, anyone who crosses beyond them is not punishable.\n\nThose outside the palace gates who violate these rules shall receive fifty lashes. If the violation was accidental, the punishment shall be reduced by two degrees.\n\nThe Gate of Noble Virtue (嘉德) and similar gates are considered palace gates, while the Gate of Compliance with Heaven (順天) and others are gates to the inner city. According to established regulations, violations at the inner city gates are treated the same as those at the palace gates. When it is said \"outside the palace gates,\" this refers specifically to those who violate rules outside the Gate of Compliance with Heaven. The phrase \"accidental violations reduce punishment by two degrees\" applies to cases where someone mistakenly walks on the imperial path while moving from within the hall to outside the palace gates. Similarly, accidental violations involving climbing high places or entering the palace halls shall also result in a reduction of two degrees in sentencing."
+  },
+  "annotations": [
+    {
+      "chinese": "有橫道及門仗外越過者，非。",
+      "english": "Any person who crosses a forbidden path (橫道, héngdào) or goes beyond the gate guards (門仗, ménzhàng) commits an offense."
+    }
+  ],
+  "qa_pairs": [],
+  "footnotes": null,
+  "translation_status": "partial",
+  "translation_errors": [
+    "Title: Failed to get pinyin/translation: Unknown error"
+  ],
+  "saved_at": "2026-01-06T10:46:27.513708"
+}

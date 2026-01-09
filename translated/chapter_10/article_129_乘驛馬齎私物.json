@@ -1,0 +1,33 @@
+{
+  "article_id": "c10_a16",
+  "article_number": 129,
+  "global_article_number": 135,
+  "title_chinese": "乘驛馬齎私物",
+  "title_pinyin": "",
+  "title_english": "乘驛馬齎私物",
+  "law_text": {
+    "chinese": "諸乘驛馬齎私物，謂非隨身衣、仗者。一斤杖六十，十斤加一等，罪止徒一年。驛驢減二等。餘條驛驢準此。",
+    "english": "Any person who uses a relay horse to carry private goods, meaning items other than clothing or weapons they are wearing or carrying, shall be punished. For every jīn (斤) of such goods, the punishment is sixty strokes of the whip. If the total weight reaches ten jīn, the penalty increases by one level, with the maximum penalty being one year of hard labor. Those who use relay donkeys instead of horses are subject to a penalty two levels less severe. Other provisions regarding relay donkeys apply in the same manner."
+  },
+  "commentary": {
+    "chinese": "乘驛馬者，〔一三〕唯得齎隨身所須衣、仗。衣謂衣被之屬，仗謂弓刀之類。除此之外，輒齎行者，一斤杖六十，十斤加一等，罪止徒一年。「驛驢減二等」，謂一斤笞四十，罪止杖九十。餘條驛驢準此者，謂「稽程」、「枉道」之類，諸條驛驢得罪，皆準馬減二等。",
+    "english": "Those who ride relay horses may only carry clothing and weapons necessary for their journey. Clothing refers to garments and bedding, while weapons refer to bows and knives. If one carries additional items beyond what is permitted, the punishment shall be sixty strokes of the cane for each jīn carried, with an increase in severity for every additional ten jīn, up to a maximum penalty of one year of hard labor. For relay donkeys, the penalties are reduced by two degrees: forty strokes of the cane per jīn, with a maximum penalty of ninety strokes. Other provisions in this code that apply similar reductions for relay donkeys include offenses such as delaying the schedule (稽程) or deviating from the designated route (枉道). In all cases where relay donkeys are involved, their penalties shall be reduced by two degrees compared to those for horses."
+  },
+  "annotations": [
+    {
+      "chinese": "謂非隨身衣、仗者。",
+      "english": "This refers to items other than personal clothing (隨身衣) and a staff or weapon (仗)."
+    },
+    {
+      "chinese": "餘條驛驢準此。",
+      "english": "Other provisions concerning relay donkeys (馭驢) shall be in accordance with these regulations."
+    }
+  ],
+  "qa_pairs": [],
+  "footnotes": null,
+  "translation_status": "partial",
+  "translation_errors": [
+    "Title: Failed to get pinyin/translation: Unknown error"
+  ],
+  "saved_at": "2026-01-06T16:53:36.837810"
+}
